@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BMI</string>
+    <string name="bmi_height">高度 (cm)</string>
+    <string name="bmi_weight">重量 (kg)</string>
+    <string name="bmi_btn">看你的BMI报告</string>
+    <string name="bmi_result">你的BMI指数是 </string>
+    <string name="bmi_warning">身高/体重不能为空。</string>
+    <string name="advice_light">你需要更多卡路里！</string>
+    <string name="advice_average">你的体重非常好！</string>
+    <string name="advice_heavy">你该注意饮食了！</string>
+    <string name="about_button">关于BMI</string>
+    <string name="about_msg">BMI = 身体质量指数 = 体重(kg) / 身高(m) 的平方。BMI 在 20 至 25 之间表示体重理想。</string>
+    <string name="menu_about">关于BMI</string>
+    <string name="menu_wiki">BMI 维基</string>
+    <string name="menu_exit">离开</string>
+    <string name="menu_language">语言</string>
+    <string name="ok">确定</string>
+</resources>

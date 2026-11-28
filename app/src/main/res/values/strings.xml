@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BMI</string>
+    <string name="bmi_height">Height (cm)</string>
+    <string name="bmi_weight">Weight (kg)</string>
+    <string name="bmi_btn">SEE BMI REPORT NOW</string>
+    <string name="bmi_result">Your BMI value is </string>
+    <string name="bmi_warning">Height/Weight cannot be empty.</string>
+    <string name="advice_light">You need more calories!</string>
+    <string name="advice_average">You look great!</string>
+    <string name="advice_heavy">You should be on diet!</string>
+
+    <string name="about_button">About BMI</string>
+    <string name="about_msg">Body Mass Index (BMI) is a measure of body fat based on height and weight. It is calculated as weight (kg) divided by height (m) squared.</string>
+
+    <string name="menu_about">About BMI</string>
+    <string name="menu_wiki">BMI Wiki</string>
+    <string name="menu_exit">Exit</string>
+    <string name="menu_language">Language</string>
+    <string name="ok">OK</string>
+
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_ctx_about" android:title="@string/menu_about" />
+    <item android:id="@+id/menu_ctx_wiki" android:title="@string/menu_wiki" />
+</menu>
+
+<!--这个是控制长按BMI图标会弹出来的选项菜单-->

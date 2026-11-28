@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--    `always` → 数值 2：一直放到 Toolbar 上，不进三点溢出菜单-->
+    <!--    `never` → 数值 0：永远放进右上角三点溢出菜单，不直接放 Toolbar-->
+    <!-- 菜单项1：关于 -->
+    <item android:id="@+id/menu_about"
+        android:title="@string/menu_about"
+        app:showAsAction="always" />
+
+    <!-- 菜单项2：Wiki -->
+    <item android:id="@+id/menu_wiki"
+        android:title="@string/menu_wiki"
+        app:showAsAction="never" />
+
+    <!-- 菜单项3：退出 -->
+    <item android:id="@+id/menu_exit"
+        android:title="@string/menu_exit"
+        app:showAsAction="never" />
+
+    <!-- 菜单项4：语言（带子菜单，嵌套menu） -->
+    <item android:id="@+id/menu_language"
+        android:title="@string/menu_language"
+        app:showAsAction="never">
+        <!-- 子菜单 -->
+        <menu>
+            <item android:id="@+id/menu_lang_en" android:title="English" />
+            <item android:id="@+id/menu_lang_zh" android:title="中文" />
+        </menu>
+    </item>
+</menu>
